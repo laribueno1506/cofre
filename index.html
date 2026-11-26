@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Cofre Secreto 💗</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <h1>Cofre Secreto 💗</h1>
+
+        <p class="subtitulo">
+            Descubra a senha secreta de 1 até 50!
+        </p>
+
+        <div class="imagem-cofre">
+            <img
+                src="imagens/fechado.png"
+                id="imagemCofre"
+                alt="Cofre fechado"
+            >
+        </div>
+
+        <p class="instrucao">Digite um número:</p>
+
+        <input
+            type="number"
+            id="numero"
+            min="1"
+            max="50"
+            placeholder="De 1 a 50"
+        >
+
+        <div class="botoes">
+
+            <button onclick="verificar()">
+                Tentar abrir ♡
+            </button>
+
+            <button onclick="reiniciar()">
+                Reiniciar jogo
+            </button>
+
+        </div>
+
+        <p id="mensagem">Boa sorte! 💕</p>
+
+        <p class="contador">
+            Tentativas:
+            <span id="tentativas">0</span>/7
+        </p>
+
+        <p id="alerta"></p>
+
+    </main>
+
+
+    <div class="overview" id="overview">
+
+        <div class="janela">
+
+            <h2>💖 Cofre desbloqueado!</h2>
+
+            <img
+                src="imagens/aberto.png"
+                alt="Cofre aberto"
+                class="imagem-aberta"
+            >
+
+            <p>Parabéns! Você descobriu a senha!</p>
+
+            <p id="resultado"></p>
+
+            <button onclick="reiniciar()">
+                Jogar novamente ♡
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>

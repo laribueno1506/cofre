@@ -1,0 +1,325 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+
+    background: linear-gradient(
+        135deg,
+        #ffc1d9,
+        #ffe4ef,
+        #ffffff
+    );
+
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+
+    color: #8f526c;
+}
+
+.container {
+    background: #ffffff;
+
+    width: 420px;
+    max-width: 100%;
+
+    padding: 35px 25px;
+
+    border-radius: 30px;
+
+    text-align: center;
+
+    box-shadow: 0 8px 30px #e9b6ca;
+
+    border: 2px solid #f9d5e3;
+}
+
+h1 {
+    color: #d66b98;
+
+    font-size: 30px;
+
+    margin-bottom: 12px;
+}
+
+.subtitulo {
+    color: #9c647c;
+
+    font-size: 15px;
+
+    margin-bottom: 20px;
+}
+
+.imagem-cofre {
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    margin: 15px auto 20px;
+}
+
+.imagem-cofre img {
+    width: 230px;
+    max-width: 100%;
+
+    height: auto;
+
+    object-fit: contain;
+
+    animation: flutuar 2s infinite ease-in-out;
+
+    transition: 0.4s;
+}
+
+@keyframes flutuar {
+
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-8px);
+    }
+
+}
+
+.instrucao {
+    margin-bottom: 12px;
+
+    font-weight: bold;
+
+    color: #a34e74;
+}
+
+input {
+    padding: 14px;
+
+    width: 100%;
+
+    font-size: 18px;
+
+    text-align: center;
+
+    border: 2px solid #f3b6ce;
+
+    border-radius: 15px;
+
+    outline: none;
+
+    background: #fff8fb;
+
+    color: #a34e74;
+
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: #df80a6;
+
+    box-shadow: 0 0 10px #f4c1d5;
+}
+
+.botoes {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 10px;
+
+    margin-top: 18px;
+}
+
+button {
+    padding: 14px 20px;
+
+    border: 2px solid #f5c4d7;
+
+    border-radius: 20px;
+
+    background: #f3a9c5;
+
+    color: white;
+
+    cursor: pointer;
+
+    font-size: 15px;
+
+    font-weight: bold;
+
+    transition: 0.3s;
+
+    box-shadow: 0 3px 7px #edc2d2;
+}
+
+button:hover {
+    background: #df83a8;
+
+    transform: scale(1.04);
+}
+
+button:active {
+    transform: scale(0.97);
+}
+
+#mensagem {
+    font-weight: bold;
+
+    min-height: 25px;
+
+    color: #d66b98;
+
+    margin-top: 20px;
+}
+
+.contador {
+    color: #9c647c;
+
+    margin-top: 12px;
+}
+
+#alerta {
+    color: #e05282;
+
+    font-weight: bold;
+
+    min-height: 22px;
+
+    margin-top: 12px;
+}
+
+.alerta-piscando {
+    animation: piscar 0.7s infinite alternate;
+}
+
+@keyframes piscar {
+
+    from {
+        opacity: 1;
+    }
+
+    to {
+        opacity: 0.4;
+    }
+
+}
+
+.overview {
+    display: none;
+
+    position: fixed;
+
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background: rgba(235, 167, 195, 0.75);
+
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+
+    z-index: 10;
+}
+
+.janela {
+    background: #fffafd;
+
+    padding: 30px 25px;
+
+    border-radius: 28px;
+
+    width: 380px;
+    max-width: 100%;
+
+    text-align: center;
+
+    box-shadow: 0 8px 30px #d994b1;
+
+    border: 2px solid #f5c4d7;
+
+    animation: aparecer 0.4s;
+}
+
+.janela h2 {
+    color: #d66b98;
+
+    margin-bottom: 15px;
+}
+
+.imagem-aberta {
+    width: 220px;
+
+    max-width: 100%;
+
+    height: auto;
+
+    object-fit: contain;
+
+    margin: 10px auto 15px;
+}
+
+.janela p {
+    color: #9c647c;
+
+    margin-bottom: 15px;
+}
+
+.janela button {
+    width: 100%;
+
+    margin-top: 10px;
+}
+
+@keyframes aparecer {
+
+    from {
+        transform: scale(0.8);
+
+        opacity: 0;
+    }
+
+    to {
+        transform: scale(1);
+
+        opacity: 1;
+    }
+
+}
+
+
+/* RESPONSIVIDADE PARA CELULARES */
+
+@media (max-width: 480px) {
+
+    body {
+        padding: 15px;
+    }
+
+    .container {
+        padding: 25px 18px;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    .imagem-cofre img {
+        width: 200px;
+    }
+
+    .imagem-aberta {
+        width: 190px;
+    }
+
+}
